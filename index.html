@@ -2,6 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<script>try{var p=JSON.parse(localStorage.getItem('worklog-v1-prefs'));if(p&&p.theme)document.documentElement.setAttribute('data-palette',p.theme)}catch(e){}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>body{margin:0}[hidden]{display:none!important}</style>
 </head>
@@ -211,7 +212,7 @@ button:focus,button:focus-visible,summary:focus-visible,input[type=checkbox]:foc
 .gitem{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
 .gitem:first-child{border-top:0}
 .gi{flex:none;width:44px;height:44px;border-radius:14px;background:var(--tint);display:grid;place-items:center;font-size:22px}
-/* responsive-v2 */html,body{width:100%;max-width:none;margin:0}*,*::before,*::after{box-sizing:border-box}main,header,nav,nav div,#scroll,.view,section,.datebar{width:100%;max-width:none!important;margin-left:0!important;margin-right:0!important}main{padding-left:max(12px,env(safe-area-inset-left,0px));padding-right:max(12px,env(safe-area-inset-right,0px))}nav{left:0;right:0}nav div{padding-left:max(8px,env(safe-area-inset-left,0px));padding-right:max(8px,env(safe-area-inset-right,0px))}.view{align-items:stretch}section{height:auto}#authForm,#welcome>div,.tcard{width:100%;max-width:none!important}#calcBtn{left:max(16px,env(safe-area-inset-left,0px))}#calc{left:max(16px,env(safe-area-inset-left,0px));max-width:calc(100vw - 32px)}@media (max-width:380px){main{padding-left:max(8px,env(safe-area-inset-left,0px));padding-right:max(8px,env(safe-area-inset-right,0px))}form,.two{grid-template-columns:1fr}section,.datebar{padding:13px;border-radius:16px}nav button{font-size:.68rem}#themes{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (min-width:700px){main{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}h1{font-size:1.6rem}section{padding:20px;border-radius:22px}#scroll{gap:16px;padding-block:16px calc(150px + env(safe-area-inset-bottom,0px))}.view{gap:16px}}@media (min-width:1024px){.view{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.view:has(>section:only-child){grid-template-columns:minmax(0,1fr)}#v-settings>#signout,#v-settings>#signAsk,#v-settings>#credit{grid-column:1/-1}#themes{grid-template-columns:repeat(5,minmax(0,1fr))}.xl-wrap{max-height:70vh}}@media (min-width:1440px){body{font-size:17px}section{padding:24px}.view{gap:20px}}@media (max-height:500px){header{padding-block:4px}h1{font-size:1.1rem}nav button{padding:4px 2px 3px}nav svg{width:22px;height:22px}#scroll{padding-bottom:calc(110px + env(safe-area-inset-bottom,0px))}#calcBtn{bottom:calc(72px + env(safe-area-inset-bottom,0px))}} </style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;700&family=Noto+Sans+Devanagari:wght@400;700&family=Noto+Sans+Bengali:wght@400;700&display=swap">
+/* responsive-v2 */html,body{width:100%;max-width:none;margin:0}*,*::before,*::after{box-sizing:border-box}main,header,nav,nav div,#scroll,.view,section,.datebar{width:100%;max-width:none!important;margin-left:0!important;margin-right:0!important}main{padding-left:max(12px,env(safe-area-inset-left,0px));padding-right:max(12px,env(safe-area-inset-right,0px))}nav{left:0;right:0}nav div{padding-left:max(8px,env(safe-area-inset-left,0px));padding-right:max(8px,env(safe-area-inset-right,0px))}.view{align-items:stretch}section{height:auto}#authForm,#welcome>div,.tcard{width:100%;max-width:none!important}#calcBtn{left:max(16px,env(safe-area-inset-left,0px))}#calc{left:max(16px,env(safe-area-inset-left,0px));max-width:calc(100vw - 32px)}@media (max-width:380px){main{padding-left:max(8px,env(safe-area-inset-left,0px));padding-right:max(8px,env(safe-area-inset-right,0px))}form,.two{grid-template-columns:1fr}section,.datebar{padding:13px;border-radius:16px}nav button{font-size:.68rem}#themes{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (min-width:700px){main{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}h1{font-size:1.6rem}section{padding:20px;border-radius:22px}#scroll{gap:16px;padding-block:16px calc(150px + env(safe-area-inset-bottom,0px))}.view{gap:16px}}@media (min-width:1024px){.view{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.view:has(>section:only-child){grid-template-columns:minmax(0,1fr)}#v-settings>#signout,#v-settings>#signAsk,#v-settings>#credit{grid-column:1/-1}#themes{grid-template-columns:repeat(5,minmax(0,1fr))}.xl-wrap{max-height:70vh}}@media (min-width:1440px){body{font-size:17px}section{padding:24px}.view{gap:20px}}@media (max-height:500px){header{padding-block:4px}h1{font-size:1.1rem}nav button{padding:4px 2px 3px}nav svg{width:22px;height:22px}#scroll{padding-bottom:calc(110px + env(safe-area-inset-bottom,0px))}#calcBtn{bottom:calc(72px + env(safe-area-inset-bottom,0px))}} </style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;700&family=Noto+Sans+Devanagari:wght@400;700&family=Noto+Sans+Bengali:wght@400;700&display=swap" media="print" onload="this.media='all'">
 <main dir="rtl" lang="ar">
 <header><div><h1>سجل عملي اليومي</h1></div><button type="button" id="gear" aria-label="الإعدادات"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"></path><circle cx="16" cy="7" r="2.6"></circle><circle cx="8" cy="17" r="2.6"></circle></svg></button></header>
 <div id="alarm" role="alert" hidden><span id="alarmText"></span><button type="button" id="alarmOpen">فتح</button></div>
@@ -476,9 +477,6 @@ button:focus,button:focus-visible,summary:focus-visible,input[type=checkbox]:foc
   <button type="button" class="main" data-lang="bn" lang="bn">বাংলা</button>
   <p class="mute">يمكنك تغييرها لاحقاً من الإعدادات<br><span lang="en" dir="ltr">You can change it later in Settings</span></p>
 </div></div>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
 <script>
 (()=>{
 const $=id=>document.getElementById(id);
@@ -1587,17 +1585,24 @@ function badge(){
 async function refreshUser(){try{await cloud.user.reload();cloud.user=fbApp.auth().currentUser;if(cloud.user.emailVerified)await cloud.user.getIdToken(true)}catch(e){return false}badge();return true}
 function wireAccount(){
   const msg=x=>$('accMsg').textContent=x;
-  $('vsend').onclick=async()=>{try{fbApp.auth().languageCode=prefs.lang;await cloud.user.sendEmailVerification();msg(L('أرسلنا رسالة التأكيد. افتح الرابط ثم اضغط "تحققت". وانظر في البريد المزعج.','Verification email sent. Open the link, then press "I verified". Check spam too.'))}catch(e){msg(authError(e))}};
+  $('vsend').onclick=async()=>{if(!cloud.db||!cloud.user.reload)return msg(L('لا يوجد اتصال بالإنترنت.','No internet connection.'));try{fbApp.auth().languageCode=prefs.lang;await cloud.user.sendEmailVerification();msg(L('أرسلنا رسالة التأكيد. افتح الرابط ثم اضغط "تحققت". وانظر في البريد المزعج.','Verification email sent. Open the link, then press "I verified". Check spam too.'))}catch(e){msg(authError(e))}};
   $('vcheck').onclick=async()=>{const ok=await refreshUser();msg(!ok?L('تعذر التحقق. تأكد من الإنترنت.','Could not check. Check your internet.'):cloud.user.emailVerified?L('تم التأكيد.','Verified.'):L('لم يصل التأكيد بعد.','Not verified yet.'))};
   let force=false;
   const ask=v=>{$('signAsk').hidden=!v;$('signout').hidden=v||!cloud.user;if(!v){force=false;$('signMsg').textContent=''}else $('signAsk').scrollIntoView({block:'nearest'})};
   $('signout').onclick=()=>ask(true);
   $('signNo').onclick=()=>ask(false);
   $('signYes').onclick=async()=>{
-    const synced=await Promise.race([cloud.db.waitForPendingWrites().then(()=>true,()=>false),new Promise(r=>setTimeout(()=>r(false),4000))]);
-    if(!synced&&!force){force=true;return $('signMsg').textContent=(L('توجد تسجيلات لم ترفع بعد. اتصل بالإنترنت. أو اضغط "نعم، خروج" مرة ثانية للخروج وفقدانها.','Some records are not uploaded yet. Connect to the internet, or press Yes, sign out again to leave and lose them.'))}
+    const s=sess;
+    if(!s||!cloud.db)return $('signMsg').textContent=L('الخروج يحتاج اتصالاً بالإنترنت.','Signing out needs an internet connection.');
+    for(const id in s.box.out)send(s,id);
+    const synced=await withTimeout(cloud.db.waitForPendingWrites(),4000).then(()=>true,()=>false);
+    await new Promise(r=>setTimeout(r,200));
+    if((!synced||pendingCount(s))&&!force){force=true;return $('signMsg').textContent=(L('توجد تسجيلات لم ترفع بعد. اتصل بالإنترنت. أو اضغط "نعم، خروج" مرة ثانية للخروج وفقدانها.','Some records are not uploaded yet. Connect to the internet, or press Yes, sign out again to leave and lose them.'))}
+    s.gone=true;sess=null;if(s.unsub)s.unsub();setSession(null);
+    try{await s.chain.catch(()=>{});await kvDel(s.key)}catch(e){}
     try{await fbApp.auth().signOut();await cloud.db.terminate();await cloud.db.clearPersistence()}catch(e){}
     try{await fbApp.delete()}catch(e){}
+    fbReady=null;
     $('signAsk').hidden=true;fbApp=null;cloud.user=null;cloud.db=null;cloud.pending=false;force=false;prefs.name='';try{localStorage.setItem(KEY+'-prefs',JSON.stringify(prefs))}catch(e){}renderName();
     resetMemo();setMode(null);try{localStorage.removeItem(KEY+'-sticky')}catch(e){}$('type').value='';store=null;all=[];terms_=null;split();editing=null;armed=null;
     $('upload').hidden=true;$('syncState').textContent='';banner();msg('');$('signMsg').textContent='';
@@ -1608,7 +1613,7 @@ function wireAccount(){
     for(const x of list)await put(x);
     $('upload').hidden=true;render();msg(L(`أضيف ${list.length} من سجل هذا الجهاز إلى حسابك.`,`Added ${list.length} records from this device to your account.`));
   };
-  $('signin').onclick=()=>{setMode(null);start()};
+  $('signin').onclick=()=>{setMode(null);setSession(null);if(sess&&sess.unsub)sess.unsub();sess=null;store=null;all=[];terms_=null;split();banner();start()};
 }
 /* ما حُفظ في هذا الجهاز بدون حساب وليس في الحساب */
 function localOnly(){
@@ -1647,46 +1652,155 @@ function authScreen(done){
   tab(false);$('auth').hidden=false;
   setTimeout(()=>{try{$('email').focus()}catch(e){}},50);
 }
-function firestoreStore(uid){
-  const col=cloud.db.collection(FB_COL).doc(uid).collection('records');
-  const sig=list=>JSON.stringify([...list].sort((a,b)=>a.id<b.id?-1:1).map(x=>Object.keys(x).sort().map(k=>[k,x[k]])));
-  /* لا ننتظر الخادم حتى يعمل التطبيق دون إنترنت */
-  const send=p=>{p.then(()=>banner(),syncError)};
-  return {
-    label:'سجلك محفوظ في السحابة ويتزامن بين أجهزتك.',
-    load:()=>new Promise((ok,no)=>{
-      let first=true,latest=[],timer=null,later=null;
-      const finish=()=>{if(!first)return;first=false;clearTimeout(timer);ok(latest)};
-      col.onSnapshot({includeMetadataChanges:true},snap=>{
-        latest=snap.docs.map(d=>d.data());cloud.pending=snap.metadata.hasPendingWrites;
-        $('syncState').textContent=cloud.pending?L('بانتظار الرفع…','Waiting to upload…'):snap.metadata.fromCache?L('بدون اتصال','Offline'):L('متزامن ✓','Synced ✓');
-        if(first){if(!snap.metadata.fromCache)finish();else if(!timer)timer=setTimeout(finish,4000);return}
-        /* تغيير من جهاز آخر */
-        clearTimeout(later);later=setTimeout(()=>{if(sig(latest)!==sig(all)){all=latest.slice();terms_=null;split();if(readPrefs(all.find(x=>x.id==='settings'))){applyTheme();applyLang()}else{render();renderWords()}}},400);
-      },err=>{syncError(err);if(first){first=false;clearTimeout(timer);no(err)}});
-    }),
-    put:async x=>send(col.doc(x.id).set(x)),
-    del:async id=>send(col.doc(id).delete())
-  };
+const sig=list=>JSON.stringify([...list].sort((a,b)=>a.id<b.id?-1:1).map(x=>Object.keys(x).sort().map(k=>[k,x[k]])));
+const withTimeout=(p,ms)=>Promise.race([p,new Promise((_,no)=>setTimeout(()=>no(new Error('timeout')),ms))]);
+const saveLocalPrefs=()=>{try{localStorage.setItem(KEY+'-prefs',JSON.stringify(prefs))}catch(e){}};
+/* ===== النسخة المحفوظة في الهاتف: التطبيق يقرأ منها ويكتب فيها أولاً، والسحابة تتزامن في الخلفية ===== */
+const SESSION=KEY+'-session';
+const getSession=()=>{try{return JSON.parse(localStorage.getItem(SESSION))}catch(e){return null}};
+const setSession=u=>{try{u?localStorage.setItem(SESSION,JSON.stringify({uid:u.uid,email:u.email,emailVerified:!!u.emailVerified})):localStorage.removeItem(SESSION)}catch(e){}};
+let idbp=null;
+/* IndexedDB، وإن لم تتوفر فالتخزين المحلي العادي */
+function idb(){
+  if(!idbp)idbp=new Promise(ok=>{try{const q=indexedDB.open('worklog-cache',1);q.onupgradeneeded=()=>q.result.createObjectStore('u');q.onsuccess=()=>ok(q.result);q.onerror=()=>ok(null)}catch(e){ok(null)}});
+  return idbp;
 }
+async function kv(mode,fn){
+  const db=await idb();
+  return new Promise((ok,no)=>{const tr=db.transaction('u',mode),q=fn(tr.objectStore('u'));tr.oncomplete=()=>ok(q.result);tr.onerror=tr.onabort=()=>no(tr.error)});
+}
+const kvGet=async k=>await idb()?kv('readonly',s=>s.get(k)):JSON.parse(localStorage.getItem(k)||'null');
+const kvSet=async(k,v)=>await idb()?kv('readwrite',s=>s.put(v,k)):localStorage.setItem(k,JSON.stringify(v));
+const kvDel=async k=>await idb()?kv('readwrite',s=>s.delete(k)):localStorage.removeItem(k);
+/* sess: المستخدم الحالي. box.recs السجلات، box.out ما لم يصل السحابة بعد */
+let sess=null, applyTimer=null, connecting=false;
+async function openCache(uid){
+  const key='worklog-cache-'+uid, box=await kvGet(key)||{recs:[],out:{},synced:false,n:0};
+  return {uid,key,box,col:null,unsub:null,sent:new Set(),chain:Promise.resolve(),server:false,first:null};
+}
+const persist=s=>s.chain=s.chain.catch(()=>{}).then(()=>s.gone?null:kvSet(s.key,s.box));
+const pendingCount=s=>Object.keys(s.box.out).length;
+function overlay(list,out){
+  const m=new Map(list.map(x=>[x.id,x]));
+  for(const id in out){const d=out[id].data;d?m.set(id,d):m.delete(id)}
+  return [...m.values()];
+}
+function syncLabel(){
+  if(!sess)return;
+  const off=!navigator.onLine;
+  $('syncState').textContent=pendingCount(sess)?(off?L('محفوظ في الهاتف، بانتظار الإنترنت للرفع','Saved on this phone, waiting for internet to upload'):L('محفوظ في الهاتف، جارٍ الرفع…','Saved on this phone, uploading…'))
+    :off?L('بدون اتصال، السجل محفوظ في الهاتف','Offline, your log is on this phone'):sess.server?L('متزامن ✓','Synced ✓'):L('جارٍ المزامنة…','Syncing…');
+}
+function send(s,id){
+  const o=s.box.out[id];if(!s.col||!o)return;
+  const tag=id+'#'+o.n;if(s.sent.has(tag))return;s.sent.add(tag);
+  const ref=s.col.doc(id);
+  (o.data?ref.set(o.data):ref.delete()).then(()=>{
+    if(s!==sess)return;
+    if(s.box.out[id]&&s.box.out[id].n===o.n){delete s.box.out[id];persist(s).catch(()=>{})}
+    banner();syncLabel();
+  },err=>{s.sent.delete(tag);syncError(err)});
+}
+async function change(s,id,data){
+  s.box.recs=s.box.recs.filter(y=>y.id!==id);if(data)s.box.recs.push(data);
+  s.box.out[id]={data,n:++s.box.n};
+  await persist(s);
+  send(s,id);syncLabel();
+}
+const cacheStore=s=>({label:'سجلك محفوظ في الهاتف والسحابة ويتزامن بين أجهزتك.',load:async()=>s.box.recs.slice(),put:x=>change(s,x.id,x),del:id=>change(s,id,null)});
+/* عرض ما وصل من السحابة دون مقاطعة الكتابة */
+function applyRemote(s){
+  clearTimeout(applyTimer);
+  applyTimer=setTimeout(()=>{
+    if(s!==sess||!appReady)return;
+    const a=document.activeElement;
+    if(busy||(a&&a.tagName==='INPUT'&&a.closest('#tGrid')))return applyRemote(s);
+    if(sig(s.box.recs)===sig(all))return;
+    all=s.box.recs.slice();terms_=null;split();
+    if(readPrefs(all.find(x=>x.id==='settings'))){saveLocalPrefs();applyTheme();applyLang()}else{render();renderWords()}
+  },400);
+}
+function listen(s){
+  s.unsub=s.col.onSnapshot({includeMetadataChanges:true},snap=>{
+    if(s!==sess)return;
+    s.server=!snap.metadata.fromCache;
+    /* نسخة Firestore المؤقتة قد تكون فارغة أو ناقصة، فلا تستبدل ما في الهاتف */
+    if(s.server||!s.box.synced){
+      const docs=snap.docs.map(d=>d.data());
+      const next=overlay(s.server?docs:overlay(s.box.recs,Object.fromEntries(docs.map(d=>[d.id,{data:d}]))),s.box.out);
+      const changed=sig(next)!==sig(s.box.recs)||(s.server&&!s.box.synced);
+      s.box.recs=next;if(s.server)s.box.synced=true;
+      if(changed){persist(s).catch(()=>{});applyRemote(s)}
+    }
+    syncLabel();
+    if(s.server&&s.first){s.first();s.first=null}
+  },err=>{s.unsub=null;s.col=null;s.sent.clear();syncError(err)});
+}
+/* تحميل Firebase في الخلفية حتى لا ينتظر التطبيق الإنترنت */
+const FB_BASE='https://www.gstatic.com/firebasejs/10.12.2/firebase-', scripts={};
+function loadScript(name){
+  return scripts[name]||(scripts[name]=new Promise((ok,no)=>{
+    const e=document.createElement('script');e.src=FB_BASE+name+'-compat.js';
+    e.onload=()=>ok();e.onerror=()=>{e.remove();delete scripts[name];no(new Error('network'))};
+    document.head.append(e);
+  }));
+}
+let fbReady=null;
+function loadFirebase(){
+  return fbReady||(fbReady=(async()=>{
+    await loadScript('app');await Promise.all([loadScript('auth'),loadScript('firestore')]);
+    fbApp=firebase.apps.find(a=>a.name===FB_APP)||firebase.initializeApp(firebaseConfig,FB_APP);
+    cloud.db=fbApp.firestore();
+    try{await cloud.db.enablePersistence({synchronizeTabs:true})}catch(e){}
+  })().catch(e=>{fbReady=null;throw e}));
+}
+const authUser=()=>new Promise(ok=>{const stop=fbApp.auth().onAuthStateChanged(u=>{setTimeout(()=>stop&&stop(),0);ok(u)})});
+async function connect(){
+  const s=sess;if(!s||s.unsub||connecting)return;connecting=true;
+  try{
+    await loadFirebase();
+    const u=await authUser();
+    if(s!==sess)return;
+    if(!u||u.uid!==s.uid){cloud.user=null;badge();banner('انتهت جلسة الدخول. سجلك محفوظ في الهاتف، ادخل من الإعدادات للمزامنة.','Your sign-in expired. Your log is safe on this phone; sign in from Settings to sync.');return}
+    cloud.user=u;setSession(u);badge();
+    s.col=cloud.db.collection(FB_COL).doc(s.uid).collection('records');
+    listen(s);
+    for(const id in s.box.out)send(s,id);
+    refreshUser();
+  }catch(e){syncLabel()}
+  finally{connecting=false}
+}
+addEventListener('online',()=>{connect();syncLabel()});
+addEventListener('offline',syncLabel);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)connect()});
+setInterval(connect,20000);
 cloudStore=async function(hadLocal){
   $('account').hidden=false;wireAccount();
-  if(typeof firebase==='undefined'){badge();$('signin').hidden=true;banner('تعذر تحميل خدمة السحابة. تأكد من الإنترنت وأعد الفتح. ما تحفظه الآن يبقى في هذا الجهاز.','The cloud service did not load. Check your internet and reopen. What you save now stays on this device.');return null}
-  /* تطبيق Firebase مستقل باسم خاص */
-  fbApp=firebase.apps.find(a=>a.name===FB_APP)||firebase.initializeApp(firebaseConfig,FB_APP);
-  let user=await new Promise(ok=>{const stop=fbApp.auth().onAuthStateChanged(u=>{setTimeout(()=>stop&&stop(),0);ok(u)})});
-  if(!user){
-    badge();
-    if(getMode()!=='local'){
+  let saved=getSession();
+  if(!saved){
+    if(getMode()==='local'){badge();return null}
+    try{await withTimeout(loadFirebase(),12000)}
+    catch(e){badge();banner('لا يوجد اتصال بالسحابة. ما تحفظه الآن يبقى في هذا الجهاز.','No connection to the cloud. What you save now stays on this device.');return null}
+    let user=await authUser();
+    if(!user){
+      badge();
       if(!hadLocal)$('welcome').hidden=false;
       user=await new Promise(done=>authScreen(done));
     }
+    if(!user)return null;
+    cloud.user=user;setSession(user);saved=getSession()||user;
+  }else cloud.user={uid:saved.uid,email:saved.email,emailVerified:saved.emailVerified};
+  sess=await openCache(saved.uid);
+  try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist().catch(()=>{})}catch(e){}
+  badge();
+  if(sess.box.synced)connect();
+  else{
+    /* أول مرة فقط على هذا الهاتف: ننتظر تنزيل السجل */
+    banner('جارٍ تنزيل سجلك من السحابة لأول مرة…','Downloading your log for the first time…');
+    try{await withTimeout(new Promise(ok=>{sess.first=ok;connect()}),8000);banner()}catch(e){}
   }
-  if(!user)return null;
-  cloud.user=user;cloud.db=fbApp.firestore();
-  try{await cloud.db.enablePersistence({synchronizeTabs:true})}catch(e){banner('هذا المتصفح لا يحفظ نسخة للعمل دون إنترنت. لا تغلق التطبيق قبل ظهور "متزامن".','This browser cannot keep an offline copy. Do not close the app before it shows "Synced".')}
-  badge();refreshUser();
-  return firestoreStore(user.uid);
+  syncLabel();
+  return cacheStore(sess);
 };
 cloud_count=()=>cloud.user?localOnly().length:0;
 cloudLang=()=>{
@@ -1700,7 +1814,7 @@ async function start(){
   const hadLocal=readPrefs(localPrefs());applyTheme();try{applyLang()}catch(e){console.error(e)}
   try{
     /* Firebase أولاً دائماً. قاعدة Claude تُستخدم فقط إذا تعذر تحميل Firebase داخل صفحة Claude المنشورة */
-    const claudeOnly=typeof firebase==='undefined'&&window.claude&&window.claude.use;
+    const claudeOnly=!!(window.claude&&window.claude.use)&&!getSession()&&await withTimeout(loadFirebase(),8000).then(()=>false,()=>true);
     if(claudeOnly){
       const [db,user]=await Promise.all([claude.use('db'),claude.use('user')]);
       const uid=db&&user?await user.id():null;
@@ -1710,6 +1824,7 @@ async function start(){
     }else store=(cloudStore&&await cloudStore(hadLocal))||localStore();
     all=await store.load();terms_=null;split();
     const had=readPrefs(chosen?null:all.find(x=>x.id==='settings'))||chosen||hadLocal;
+    if(had)saveLocalPrefs();
     if(pendingName){prefs.name=pendingName;pendingName='';storePrefs()}
     applySticky();resetMemo();
     whereKey=store.label;$('save').disabled=$('msave').disabled=$('esave').disabled=$('make').disabled=$('wsave').disabled=$('psave').disabled=$('plsave').disabled=$('export').disabled=$('import').disabled=false;applyTheme();applyLang();
@@ -1771,6 +1886,7 @@ addEventListener('popstate',e=>{
 window.worklogText=t;window.worklogL=L;window.worklogView=()=>curView;
 window.worklogDay=dayGroups;
 start();
+if('serviceWorker' in navigator&&location.protocol==='https:'&&!window.claude)navigator.serviceWorker.register('worklog-sw.js').catch(()=>{});
 })();
 </script>
 <script>
